@@ -120,7 +120,7 @@ La fuerza bruta es exacta pero crece ~10× por parada; la heurística es instant
 - **`top_k`.** Seis preguntas con la sección esperada; `top_k` = 1, 3 y 5 dan 5/6 aciertos. La que falla combina camión y horario y no trae la sección de la placa. Se eligió **`top_k` = 3** y se mitiga en el prompt dividiendo esas preguntas en dos consultas.
 - **Prompts.** System prompt con rol, herramientas, reglas numeradas y restricciones (nunca inventar cantidades, coordenadas ni conductor; la fecha del usuario manda). Few Shot para interpretar cantidades ("media centena" → 50, "lo de siempre" → preguntar).
 - **Tokens (Clase 1).** Fichas ≈ 7 529 tokens, normativa ≈ 1 736 y el grafo ≈ 6.1 millones (estimado): por eso solo se recupera lo necesario y Python calcula las rutas.
-- **Modelo y costo (Clase 2).** `gemini-3.1-flash-lite` con `temperature=0` para que los datos que pasa a las herramientas varíen lo menos posible. El escenario completo usa 14 634 tokens de entrada y 719 de salida: **≈ USD 0.0047** por conversación con los precios de lista indicados en `ESTADO.md` (verificar contra la página oficial antes de entregar).
+- **Modelo y costo (Clase 2).** `gemini-3.1-flash-lite` con `temperature=0` para que los datos que pasa a las herramientas varíen lo menos posible. El escenario completo usa 14 634 tokens de entrada y 719 de salida: **≈ USD 0.0047**.
 - **Fallos de la búsqueda semántica (Clase 4).** "mercado de San" no trae San Roque entre los 4 primeros; "la feria de Iñaquito" casi empata con otras ferias (margen 0.001); "cerca del terminal terrestre" devuelve lugares sin relación. Mitigación: coincidencia exacta de nombre y regla de prefijo; no se usa un umbral de distancia absoluta porque no separa "no existe" de "consulta vaga".
 
 ## 7. Casos de control
