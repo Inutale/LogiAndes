@@ -1,0 +1,1 @@
+DSP-0001 | registrado 2026-12-08 18:34 | fecha 2026-12-15 | camion LA-02 | conductor Carlos Mena | Viaje 1: San Roque (80) > Central (120) ; Viaje 2: Santa Clara (60) > Iñaquito (90) | cajas 350 | 40.38 km | 286 min | USD 89.34
