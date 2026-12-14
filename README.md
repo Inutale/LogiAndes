@@ -6,6 +6,8 @@ Proyecto Final 2026 · Equipo 1 · **LogiAndes S.A.** (lácteos, planta en el Me
 
 **Integrante:** Ricardo Rivas M. 
 
+**Enlace al Video:** https://drive.google.com/file/d/10ReVO91obLW18eRD3XsKIHmNQRHzCd9f/view?usp=sharing 
+
 ## 1. Qué hace
 
 Un asistente que conversa con el jefe de logística y, a partir de un chat o de la foto de una nota de pedido:
